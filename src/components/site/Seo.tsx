@@ -25,7 +25,7 @@ const Seo = ({
   modifiedTime,
   keywords,
 }: SeoProps) => {
-  const canonical = `${SITE_URL}${path}`
+  const canonical = 'https://smalltech.sourcecraft.site' + (path.endsWith('/') ? path : path + '/')
   const fullTitle = title
 
   // react-helmet-async (через <Head> vite-react-ssg) сбрасывает <title>, если
